@@ -78,7 +78,7 @@ with st.sidebar:
     st.markdown("Preencha os dados abaixo para despachar o agente.")
     
     empresa = st.text_input("🏢 Empresa Alvo", placeholder="Ex: OpenAI", help="Nome da organização a ser investigada.")
-    objetivo = st.text_input("🎯 Objetivo Principal", placeholder="Ex: Riscos de investimento", help="O foco que o analista deve ter no dossiê.")
+    objetivo = st.text_area("🎯 Objetivo Principal", placeholder="Ex: Avaliar a saúde financeira e riscos de investimento, focando nos últimos 5 anos...", help="Detalhe o foco que o agente analista deve ter no dossiê (Máx. 500 caracteres).", max_chars=500, height=120)
     
     st.markdown("---")
     iniciar = st.button("🚀 Iniciar Investigação", use_container_width=True)

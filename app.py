@@ -58,16 +58,7 @@ st.markdown("""
         border: none;
     }
 
-    /* Container do Dossiê para destacar do fundo */
-    .dossier-box {
-        background-color: rgba(128, 128, 128, 0.05); 
-        border-radius: 12px;
-        padding: 2.5rem;
-        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
-        margin-top: 1rem;
-        border: 1px solid rgba(255, 255, 255, 0.1);
-    }
-    
+
     /* Responsividade */
     @media (max-width: 768px) {
         .hero-title { font-size: 2.5rem; }
@@ -178,6 +169,5 @@ if iniciar:
                 except Exception as e:
                     st.warning(f"Erro ao gerar PDF: {e}")
 
-            st.markdown('<div class="dossier-box">', unsafe_allow_html=True)
-            st.markdown(dossie_result)
-            st.markdown('</div>', unsafe_allow_html=True)
+            with st.container(border=True):
+                st.markdown(dossie_result)

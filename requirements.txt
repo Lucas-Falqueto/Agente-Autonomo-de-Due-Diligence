@@ -1,0 +1,12 @@
+langchain
+langgraph
+langchain-openai
+chromadb
+beautifulsoup4
+python-dotenv
+tavily-python
+langchain-community
+streamlit
+langgraph-checkpoint-sqlite
+markdown
+xhtml2pdf

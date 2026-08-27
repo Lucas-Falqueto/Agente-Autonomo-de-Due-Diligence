@@ -59,7 +59,7 @@ Execute os passos abaixo em seu terminal para colocar o agente online:
 
 1. **Clone o repositório e acesse a pasta raiz:**
    ```bash
-   git clone <url-do-seu-repo>
+   git clone https://github.com/Lucas-Falqueto/Agente-Autonomo-de-Due-Diligence.git
    cd due-diligence-agent
    ```
 
